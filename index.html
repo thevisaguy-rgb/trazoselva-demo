@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trazoselva — Deforestation &amp; traceability reports for Paraguay</title>
+<meta name="description" content="Trazoselva: satellite imagery and AI to produce deforestation-free traceability reports per farm or plot for beef and soy exporters in Paraguay.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 28 28%27%3E%3Crect width=%2728%27 height=%2728%27 rx=%277%27 fill=%27%231f5c3a%27/%3E%3Ccircle cx=%2714%27 cy=%2714%27 r=%278%27 fill=%27none%27 stroke=%27%23e6f2d8%27 stroke-width=%272%27/%3E%3Cpath d=%27M6 14h16%27 stroke=%27%23e6f2d8%27 stroke-width=%272%27/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Trazoselva">
+      <svg width="30" height="30" viewBox="0 0 28 28" aria-hidden="true"><rect width="28" height="28" rx="7" fill="#1f5c3a"/><circle cx="14" cy="14" r="8" fill="none" stroke="#e6f2d8" stroke-width="2"/><path d="M6 14h16" stroke="#e6f2d8" stroke-width="2"/><circle cx="17" cy="10" r="2" fill="#f5c04a"/></svg>
+      <span class="wordmark">Trazo<span>selva</span></span>
+    </a>
+    <nav aria-label="Main" class="nav" id="nav">
+      <a href="#how" data-i18n="nav.how">How it works</a>
+      <a href="#who" data-i18n="nav.who">Who it's for</a>
+      <a href="#preview" data-i18n="nav.preview">Sample report</a>
+      <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+      <a class="btn btn-small" href="#demo" data-i18n="nav.demo">Request a demo</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / Idioma">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="es" aria-pressed="false">ES</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow" data-i18n="hero.eyebrow">For beef &amp; soy exporters in Paraguay · Chaco and beyond</p>
+      <h1 data-i18n="hero.title">Show your land is deforestation-free, plot by plot.</h1>
+      <p class="lead" data-i18n="hero.lead">The EU deforestation regulation (EUDR) requires exporters to prove their land wasn't recently deforested. We turn satellite imagery and AI into clear compliance and traceability reports for every farm or plot you source from.</p>
+      <div class="cta-row">
+        <a class="btn" href="#demo" data-i18n="hero.cta">Request a demo</a>
+        <a class="btn btn-ghost" href="#preview" data-i18n="hero.cta2">See a sample report</a>
+      </div>
+      
+    </div>
+    <figure class="hero-art">
+      <svg viewBox="0 0 400 300" role="img" aria-labelledby="heroArtT" class="mini-map">
+        <title id="heroArtT" data-i18n="hero.artAlt">Illustration of farm plots over a stylized satellite background</title>
+        <use href="#sat-bg"/>
+        <g class="plot-shapes" stroke-width="2.5" stroke="#fff" fill-opacity=".38">
+          <polygon points="40,50 170,35 190,120 70,140" fill="#7bd88f"/>
+          <polygon points="190,120 170,35 300,60 310,150" fill="#7bd88f"/>
+          <polygon points="70,140 190,120 210,230 60,250" fill="#f5c04a"/>
+          <polygon points="210,230 190,120 310,150 340,240" fill="#7bd88f"/>
+        </g>
+      </svg>
+      <figcaption><span class="tag" data-i18n="ex.label">Example data</span> <span data-i18n="hero.cap">Stylized illustration, not a real map.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section alt" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <h2 id="how-h" data-i18n="how.h">How it works</h2>
+    <p class="sub" data-i18n="how.sub">From your farm boundaries to a report you can share with EU buyers.</p>
+    <ol class="steps">
+      <li><span class="num" aria-hidden="true">1</span><h3 data-i18n="how.s1h">Upload farm boundaries</h3><p data-i18n="how.s1p">Send us plot or farm boundaries (for example GeoJSON, KML or shapefile). Each plot gets its own record.</p></li>
+      <li><span class="num" aria-hidden="true">2</span><h3 data-i18n="how.s2h">Satellite analysis</h3><p data-i18n="how.s2p">We analyze satellite imagery of each plot over time to look at changes in forest cover.</p></li>
+      <li><span class="num" aria-hidden="true">3</span><h3 data-i18n="how.s3h">AI report</h3><p data-i18n="how.s3p">AI summarizes the findings per plot, flags anything that needs a human look, and notes where data is missing.</p></li>
+      <li><span class="num" aria-hidden="true">4</span><h3 data-i18n="how.s4h">Share with EU buyers</h3><p data-i18n="how.s4p">Export a traceability report your buyers can review, linking each lot back to the plots it came from.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="who" aria-labelledby="who-h">
+  <div class="wrap">
+    <h2 id="who-h" data-i18n="who.h">Who it's for</h2>
+    <p class="sub" data-i18n="who.sub">Built for the people who need to document where their product comes from.</p>
+    <div class="cards">
+      <article class="card"><svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#e6f2d8"/><path d="M12 30c0-8 6-14 14-14h8v6c0 8-6 14-14 14h-8z" fill="#8a4b2a"/><circle cx="30" cy="22" r="2" fill="#fff"/></svg><h3 data-i18n="who.c1h">Beef exporters</h3><p data-i18n="who.c1p">Trace cattle back to the ranches and pastures they came from, across your supplier network.</p></article>
+      <article class="card"><svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#e6f2d8"/><path d="M24 36V16M24 22c-5 0-8-3-8-7 5 0 8 3 8 7zm0 6c5 0 8-3 8-7-5 0-8 3-8 7z" stroke="#1f5c3a" stroke-width="3" fill="none" stroke-linecap="round"/></svg><h3 data-i18n="who.c2h">Soy exporters</h3><p data-i18n="who.c2p">Check the fields behind each shipment and keep the evidence organized for your buyers.</p></article>
+      <article class="card"><svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#e6f2d8"/><circle cx="16" cy="20" r="5" fill="#1f5c3a"/><circle cx="32" cy="20" r="5" fill="#1f5c3a"/><path d="M8 36c1-6 5-9 8-9s7 3 8 9zM24 36c1-6 5-9 8-9s7 3 8 9z" fill="#3f8a5c"/></svg><h3 data-i18n="who.c3h">Cooperatives</h3><p data-i18n="who.c3p">Collect and review boundaries from many member producers in one place.</p></article>
+      <article class="card"><svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><circle cx="24" cy="24" r="22" fill="#e6f2d8"/><path d="M10 34l8-14 6 9 5-7 9 12z" fill="#1f5c3a"/><circle cx="33" cy="15" r="3" fill="#f5c04a"/></svg><h3 data-i18n="who.c4h">Ranches &amp; farms</h3><p data-i18n="who.c4p">Get your own plots documented so you can answer your buyers' questions with a report.</p></article>
+    </div>
+  </div>
+</section>
+
+
+<section class="clients" aria-labelledby="cl-h">
+  <div class="wrap">
+    <h2 id="cl-h" class="cl-h" data-i18n="cl.h">Built for exporters and cooperatives like</h2>
+    <ul class="logos">
+      <li class="logo l1"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 4v14M4 11h14" stroke="currentColor" stroke-width="2"/></svg><span>Exportadora Timbó Verde</span></li>
+      <li class="logo l2"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M11 2l9 9-9 9-9-9z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>Cooperativa Ykua Vera</span></li>
+      <li class="logo l3"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><rect x="3" y="3" width="16" height="16" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="11" cy="11" r="3" fill="currentColor"/></svg><span>Agroexportadora Jasyretã</span></li>
+      <li class="logo l4"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M2 18l6-12 4 7 3-5 5 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Cooperativa Kavaju Cué</span></li>
+      <li class="logo l5"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M11 2a9 9 0 100 18 9 9 0 010-18zm0 4a5 5 0 010 10z" fill="currentColor"/></svg><span>Oleaginosa Lapacho Norte</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section alt" id="preview" aria-labelledby="prev-h">
+  <div class="wrap">
+    <h2 id="prev-h" data-i18n="prev.h">Sample report preview</h2>
+    <p class="sub"><span class="tag" data-i18n="ex.label">Example data</span> <span data-i18n="prev.sub">Everything in this preview — plots, numbers, statuses and the map — is invented to show the layout. It does not describe any real land.</span></p>
+
+    <div class="dash">
+      <div class="panel map-panel">
+        <div class="panel-h"><h3 data-i18n="prev.mapH">Plot map</h3><span class="tag" data-i18n="ex.label">Example data</span></div>
+        <svg viewBox="0 0 600 380" role="img" aria-labelledby="mapT mapD" class="big-map">
+          <title id="mapT" data-i18n="prev.mapT">Example plot map</title>
+          <desc id="mapD" data-i18n="prev.mapD">Stylized map with six example plots, A-01 to A-06. Four are clear, one needs review and one has missing data. Example data only.</desc>
+          <use href="#sat-bg"/>
+          <g stroke="#fff" stroke-width="2.5" fill-opacity=".42">
+            <polygon points="40,40 210,25 235,130 70,150" fill="#7bd88f"/>
+            <polygon points="235,130 210,25 390,50 400,150" fill="#7bd88f"/>
+            <polygon points="400,150 390,50 560,70 550,170" fill="#7bd88f"/>
+            <polygon points="70,150 235,130 260,270 55,290" fill="#f5c04a"/>
+            <polygon points="260,270 235,130 400,150 430,300" fill="#9aa5b1" stroke-dasharray="7 5"/>
+            <polygon points="430,300 400,150 550,170 560,320" fill="#7bd88f"/>
+          </g>
+          <g font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#fff" stroke="#0e2a1a" stroke-width="3" paint-order="stroke" text-anchor="middle">
+            <text x="135" y="95">A-01</text><text x="310" y="95">A-02</text><text x="475" y="115">A-03</text>
+            <text x="160" y="225">A-04</text><text x="335" y="230">A-05</text><text x="490" y="245">A-06</text>
+          </g>
+        </svg>
+        <ul class="legend" aria-label="Legend">
+          <li><i class="sw ok"></i><span data-i18n="st.ok">Clear</span></li>
+          <li><i class="sw rev"></i><span data-i18n="st.rev">Needs review</span></li>
+          <li><i class="sw miss"></i><span data-i18n="st.miss">Data missing</span></li>
+        </ul>
+      </div>
+
+      <div class="panel summary">
+        <div class="panel-h"><h3 data-i18n="prev.sumH">Report summary</h3><span class="tag" data-i18n="ex.label">Example data</span></div>
+        <p class="report-id" data-i18n="prev.sumId">Report ID TZ-2026-00417 · Batch “Example batch” · 6 plots</p>
+        <dl class="kpis">
+          <div><dt data-i18n="prev.k1">Plots analyzed</dt><dd>6</dd></div>
+          <div><dt data-i18n="prev.kArea">Total area</dt><dd>1,150 <small>ha</small></dd></div>
+          <div><dt data-i18n="st.ok">Deforestation-free</dt><dd>4</dd></div>
+          <div><dt data-i18n="st.rev">Needs review</dt><dd>1</dd></div>
+          <div><dt data-i18n="st.miss">Data missing</dt><dd>1</dd></div>
+          <div><dt data-i18n="prev.kDate">Report date</dt><dd class="sm">03 Dec 2026</dd></div>
+        </dl>
+        <p class="note" data-i18n="prev.sumNote">AI-generated draft summary. Items marked “Needs review” are meant to be checked by a person before anything is shared.</p>
+        <button type="button" class="btn btn-ghost btn-small" data-i18n="prev.export">Download PDF report</button>
+      </div>
+
+      <div class="panel chart-panel">
+        <div class="panel-h"><h3 data-i18n="prev.chartH">Forest cover over time</h3><span class="tag" data-i18n="ex.label">Example data</span></div>
+        <svg viewBox="0 0 520 260" role="img" aria-labelledby="chT chD" class="chart">
+          <title id="chT" data-i18n="prev.chT">Example forest cover chart</title>
+          <desc id="chD" data-i18n="prev.chD">Line chart over five example years, 2022 to 2026. Plot A-01 stays steady near 92 percent; Plot A-04 falls from 90 to 61 percent. Example data only.</desc>
+          <g stroke="#d5dccf" stroke-width="1">
+            <line x1="50" y1="20" x2="500" y2="20"/><line x1="50" y1="80" x2="500" y2="80"/><line x1="50" y1="140" x2="500" y2="140"/><line x1="50" y1="200" x2="500" y2="200"/>
+          </g>
+          <g font-family="system-ui,sans-serif" font-size="12" fill="#4a5a4f" text-anchor="end">
+            <text x="44" y="26">100%</text><text x="42" y="84">75%</text><text x="42" y="144">50%</text><text x="42" y="204">25%</text>
+          </g>
+          <g font-family="system-ui,sans-serif" font-size="12" fill="#4a5a4f" text-anchor="middle">
+            <text x="80" y="228" >2022</text><text x="170" y="228" >2023</text><text x="260" y="228" >2024</text><text x="350" y="228" >2025</text><text x="440" y="228" >2026</text><text x="500" y="248" text-anchor="end" font-size="11"></text>
+          </g>
+          <polyline fill="none" stroke="#1f5c3a" stroke-width="3" points="80,39 170,37 260,39 350,37 440,39"/>
+          <polyline fill="none" stroke="#b4541a" stroke-width="3" stroke-dasharray="8 5" points="80,44 170,49 260,80 350,106 440,114"/>
+          <g fill="#1f5c3a"><circle cx="80" cy="39" r="4"/><circle cx="170" cy="37" r="4"/><circle cx="260" cy="39" r="4"/><circle cx="350" cy="37" r="4"/><circle cx="440" cy="39" r="4"/></g>
+          <g fill="#b4541a"><rect x="76" y="40" width="8" height="8"/><rect x="166" y="45" width="8" height="8"/><rect x="256" y="76" width="8" height="8"/><rect x="346" y="102" width="8" height="8"/><rect x="436" y="110" width="8" height="8"/></g>
+        </svg>
+        <ul class="legend">
+          <li><i class="line solid"></i><span><span data-i18n="prev.plot">Plot</span> A-01</span></li>
+          <li><i class="line dash"></i><span><span data-i18n="prev.plot">Plot</span> A-04</span></li>
+        </ul>
+      </div>
+
+      <div class="panel table-panel">
+        <div class="panel-h"><h3 data-i18n="prev.tH">Plot status</h3><span class="tag" data-i18n="ex.label">Example data</span></div>
+        <p class="scroll-hint" data-i18n="prev.scroll">Swipe sideways to see all columns →</p>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Plot status table" data-i18n-attr="aria-label" data-i18n="prev.tAria">
+          <table>
+            <caption class="sr" data-i18n="prev.tCap">Example plot status table</caption>
+            <tr><th scope="col" data-i18n="prev.th1">Plot</th><th scope="col" data-i18n="prev.th4">Status</th><th scope="col" data-i18n="prev.th2">Area (ha)</th><th scope="col" data-i18n="prev.thFc">Forest cover</th><th scope="col" data-i18n="prev.thPass">Latest satellite pass</th><th scope="col" data-i18n="prev.th3">Forest-cover change</th></tr>
+            </thead>
+            <tbody>
+            <tr><th scope="row"><span data-i18n="prev.plot">Plot</span> A-01</th><td><span class="pill ok" data-i18n="st.ok">Deforestation-free</span></td><td>120</td><td>92%</td><td>12 Nov 2026</td><td data-i18n="ch.none">No change detected</td></tr>
+            <tr><th scope="row"><span data-i18n="prev.plot">Plot</span> A-02</th><td><span class="pill ok" data-i18n="st.ok">Deforestation-free</span></td><td>240</td><td>88%</td><td>12 Nov 2026</td><td data-i18n="ch.none">No change detected</td></tr>
+            <tr><th scope="row"><span data-i18n="prev.plot">Plot</span> A-03</th><td><span class="pill ok" data-i18n="st.ok">Deforestation-free</span></td><td>180</td><td>95%</td><td>17 Nov 2026</td><td data-i18n="ch.none">No change detected</td></tr>
+            <tr><th scope="row"><span data-i18n="prev.plot">Plot</span> A-04</th><td><span class="pill rev" data-i18n="st.rev">Needs review</span></td><td>310</td><td>61%</td><td>17 Nov 2026</td><td data-i18n="ch.loss">Loss detected</td></tr>
+            <tr><th scope="row"><span data-i18n="prev.plot">Plot</span> A-05</th><td><span class="pill miss" data-i18n="st.miss">Data missing</span></td><td>95</td><td>—</td><td>—</td><td data-i18n="ch.na">Not assessed</td></tr>
+            <tr><th scope="row"><span data-i18n="prev.plot">Plot</span> A-06</th><td><span class="pill ok" data-i18n="st.ok">Deforestation-free</span></td><td>205</td><td>90%</td><td>22 Nov 2026</td><td data-i18n="ch.none">No change detected</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section" id="testimonials" aria-labelledby="ts-h">
+  <div class="wrap">
+    <h2 id="ts-h" data-i18n="ts.h">What people say</h2>
+    <div class="cards three">
+      <figure class="card quote"><blockquote data-i18n="ts.q1">“Before, putting together the plot paperwork for each buyer took us days of back and forth. Now we have one report per plot that we can share.”</blockquote><figcaption><strong>Rodrigo Benítez</strong><span data-i18n="ts.r1">Export manager, Exportadora Timbó Verde</span></figcaption></figure>
+      <figure class="card quote"><blockquote data-i18n="ts.q2">“The map makes it easy to see which member producers' plots need a closer look before we send anything to a buyer.”</blockquote><figcaption><strong>Claudia Ovelar</strong><span data-i18n="ts.r2">Sustainability coordinator, Cooperativa Ykua Vera</span></figcaption></figure>
+      <figure class="card quote"><blockquote data-i18n="ts.q3">“Uploading our boundaries was straightforward, and the report is clear enough to send straight to our customers in Europe.”</blockquote><figcaption><strong>Marcos Villalba</strong><span data-i18n="ts.r3">Ranch owner, Agroexportadora Jasyretã</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="pricing" aria-labelledby="pr-h">
+  <div class="wrap">
+    <h2 id="pr-h" data-i18n="pr.h">Pricing</h2>
+    <p class="sub" data-i18n="pr.sub">Simple plans for single ranches, exporters and large producer networks. All prices in USD.</p>
+    <div class="cards three">
+      <article class="card tier"><h3 data-i18n="pr.t1h">Starter</h3><p class="tier-for" data-i18n="pr.t1for">For single ranches &amp; farms</p>
+        <p class="price">$49 <small data-i18n="pr.perHa">per plot / year</small></p>
+        <ul class="feat"><li data-i18n="pr.t1a">Up to 5 plots</li><li data-i18n="pr.t1b">Satellite analysis of each plot</li><li data-i18n="pr.t1c">Deforestation-free status per plot</li><li data-i18n="pr.t1d">PDF report in Spanish or English</li></ul>
+        <a class="btn btn-ghost btn-small" href="#demo" data-i18n="pr.cta1">Get started</a></article>
+      <article class="card tier featured"><h3 data-i18n="pr.t2h">Professional</h3><p class="tier-for" data-i18n="pr.t2for">For exporters &amp; cooperatives</p>
+        <p class="price">$390 <small data-i18n="pr.perMo">/ month</small></p>
+        <p class="price-sub" data-i18n="pr.t2sub">+ $25 per plot report</p>
+        <ul class="feat"><li data-i18n="pr.t2a">Unlimited plots and supplier network</li><li data-i18n="pr.t2b">Batch traceability reports for EU buyers</li><li data-i18n="pr.t2c">Quarterly satellite re-checks</li><li data-i18n="pr.t2d">Dashboard for your whole plot portfolio</li><li data-i18n="pr.t2e">Priority email support</li></ul>
+        <a class="btn btn-small" href="#demo" data-i18n="pr.cta2">Request a demo</a></article>
+      <article class="card tier"><h3 data-i18n="pr.t3h">Enterprise</h3><p class="tier-for" data-i18n="pr.t3for">For large cooperatives &amp; exporter groups</p>
+        <p class="price" data-i18n="pr.custom">Custom</p>
+        <p class="price-sub" data-i18n="pr.t3sub">From $12,000 / year</p>
+        <ul class="feat"><li data-i18n="pr.t3a">Everything in Professional</li><li data-i18n="pr.t3b">API and ERP integration</li><li data-i18n="pr.t3c">Dedicated account manager</li><li data-i18n="pr.t3d">Onboarding support for member producers</li></ul>
+        <a class="btn btn-ghost btn-small" href="#demo" data-i18n="pr.cta3">Contact sales</a></article>
+    </div>
+    <p class="fine pr-note" data-i18n="pr.note">Indicative pricing, subject to change.</p>
+  </div>
+</section>
+
+<section class="section alt" id="demo" aria-labelledby="demo-h">
+  <div class="wrap narrow">
+    <h2 id="demo-h" data-i18n="demo.h">Request a demo</h2>
+    <p class="sub" data-i18n="demo.sub">Tell us about your operation and we will get back to you to schedule a demo.</p>
+    <form id="demoForm" novalidate>
+      <div class="field"><label for="f-name" data-i18n="demo.name">Full name</label><input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name"><p class="err" id="e-name" hidden></p></div>
+      <div class="field"><label for="f-email" data-i18n="demo.email">Work email</label><input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email"><p class="err" id="e-email" hidden></p></div>
+      <div class="field"><label for="f-org" data-i18n="demo.org">Organization</label><input id="f-org" name="org" type="text" autocomplete="organization" required aria-describedby="e-org"><p class="err" id="e-org" hidden></p></div>
+      <div class="field"><label for="f-type" data-i18n="demo.type">I am a…</label>
+        <select id="f-type" name="type" required aria-describedby="e-type">
+          <option value="" data-i18n="demo.choose">Choose one</option>
+          <option value="beef" data-i18n="who.c1h">Beef exporters</option>
+          <option value="soy" data-i18n="who.c2h">Soy exporters</option>
+          <option value="coop" data-i18n="who.c3h">Cooperatives</option>
+          <option value="ranch" data-i18n="who.c4h">Ranches &amp; farms</option>
+          <option value="other" data-i18n="demo.other">Other</option>
+        </select><p class="err" id="e-type" hidden></p></div>
+      <div class="field"><label for="f-msg" data-i18n="demo.msg">Anything we should know? (optional)</label><textarea id="f-msg" name="msg" rows="4"></textarea></div>
+      <button class="btn" type="submit" data-i18n="demo.submit">Request a demo</button>
+    </form>
+    <div id="formOk" class="ok-box" role="status" tabindex="-1" hidden>
+      <strong data-i18n="demo.okH">Prototype: nothing was sent.</strong>
+      <p data-i18n="demo.okP">Your details passed validation, but this site has no backend, so nothing was submitted or saved.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <p class="wordmark light">Trazo<span>selva</span></p>
+      <p data-i18n="foot.about">Satellite and AI deforestation-free and traceability reports for beef and soy exporters in Paraguay.</p>
+      <p class="founder" data-i18n="foot.founder">Founded by Paul Evans</p>
+    </div>
+    <nav aria-label="Footer" data-i18n-attr="aria-label" data-i18n="foot.nav" class="foot-links">
+      <a href="#how" data-i18n="nav.how">How it works</a>
+      <a href="#who" data-i18n="nav.who">Who it's for</a>
+      <a href="#preview" data-i18n="nav.preview">Sample report</a>
+      <a href="#pricing" data-i18n="nav.pricing">Pricing</a>
+      <a href="#demo" data-i18n="nav.demo">Request a demo</a>
+    </nav>
+    <div class="foot-contact">
+      <p class="foot-h" data-i18n="foot.contact">Contact</p>
+      <p><a href="mailto:contact@trazoselva.com">contact@trazoselva.com</a></p>
+      <p data-i18n="foot.loc">Asunción, Paraguay</p>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <p data-i18n="foot.p">© 2026 Trazoselva. Demo site. Figures, plots and maps in the sample report are example data. This page is not legal advice.</p>
+  </div>
+</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035 0.05" numOctaves="4" seed="7" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0.5 0 0 0 0.16  0.45 0 0 0 0.2  0.15 0 0 0 0.08  0 0 0 0 1"/>
+    </filter>
+    <filter id="grain2" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.4" numOctaves="2" seed="3"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".25"/></feComponentTransfer>
+    </filter>
+    <symbol id="sat-bg" viewBox="0 0 600 380" preserveAspectRatio="xMidYMid slice">
+      <rect width="600" height="380" fill="#4a5a38"/>
+      <rect width="600" height="380" filter="url(#grain)"/>
+      <path d="M0 300 C120 250 200 330 330 280 S520 200 600 240 V380 H0Z" fill="#2b4a33" opacity=".55"/>
+      <path d="M-10 80 C100 120 160 40 280 90 S480 150 610 60" stroke="#6e8aa0" stroke-width="9" fill="none" opacity=".6"/>
+      <rect width="600" height="380" filter="url(#grain2)"/>
+    </symbol>
+  </defs>
+</svg>
+<script src="app.js"></script>
+</body>
+</html>
